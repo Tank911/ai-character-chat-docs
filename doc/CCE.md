@@ -1,7 +1,7 @@
 
 # Custom Code Examples
 
-**Note**: The examples on this page use `oc.generateText({instruction:"...", startWith:"..."})`, as explained on the [Custom Code](#custom-code) page.
+**Note**: The examples on this page use `oc.generateText({instruction:"...", startWith:"..."})`, as explained on the [Custom Code](Custom%20Code.md) page.
 
 ## Add a "refinement" step to the messages that your character generates
 
