@@ -11,7 +11,7 @@ Some examples of what you can do with this:
  * Give your character access to the internet (e.g. so you can ask it to summarise webpages)
  * Improve your character's memory by setting up your own embedding/retrieval system (see "Storing Data" section below) 
  * Give your character a voice using [kokoro-js](https://perchance.org/text-to-audiobook) or your browser's [built-in](https://user.uploads.dev/file/a0da0da67fe07f8ad9981ef3665d12fb.txt) text-to-speech
- * Allow your character to run custom JS or [Python](Running Python Code.md) code
+ * Allow your character to run custom JS or [Python](Running%20Python%20Code.md) code
  * Give your character the ability to create pictures using Stable Diffusion
  * [Auto-delete/retry messages](CCE.md) from your character that contain certain keywords
  * Change the background image of the chat, or the chat bubble style, or the avatar images, or the music, depending on what's happening in your story
