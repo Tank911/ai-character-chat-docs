@@ -50,7 +50,7 @@ In the code below:
 
 * `oc.thread.on("MessageAdded", ...)` is used to trigger the code
 * `oc.generateText` is used to classify the messages that are added into one of the facial expressions that you've given
-* `<!--hidden-from-ai-start-->...<!--hidden-from-ai-end-->` is used to hide the appended images from the AI, so it doesn't get confused and start trying to make up its own image URLs based on the pattern that it observes in previous messages. **Edit**: There now exists the [`oc.messageRenderingPipeline`](#custom-code) feature, which is probably a better approach for this sort of thing.
+* `<!--hidden-from-ai-start-->...<!--hidden-from-ai-end-->` is used to hide the appended images from the AI, so it doesn't get confused and start trying to make up its own image URLs based on the pattern that it observes in previous messages. **Edit**: There now exists the [`oc.messageRenderingPipeline`](Custom%20Code.md) feature, which is probably a better approach for this sort of thing.
 
 You can replace the `<expression>: <url>` list with your own.
 
@@ -170,7 +170,7 @@ character name ; franchise ; avatar url ; personality
 character name ; franchise ; avatar url ; personality
 ...
 ```
-And to reference `personality`, you'd use `${c[3]}` in the code. ChatGPT-4 should be able to help you customise it if you paste the explanation that I've written here. You can also change anything else about the character with `oc.character.propertyNameYouWantToChange` - see here: [Custom Code](#custom-code)
+And to reference `personality`, you'd use `${c[3]}` in the code. ChatGPT-4 should be able to help you customise it if you paste the explanation that I've written here. You can also change anything else about the character with `oc.character.propertyNameYouWantToChange` - see here: [Custom Code](Custom%20Code.md)
 
 (BTW, the reason you'll want to sign up for Github is because it's one of the few places that you can create a simple text file that can be downloaded from another webpage. Normally the JS code on one page can't download some files from a different website due to a thing called "CORS". On top of this, Github is just really reputable and can be trusted to host your file forever. If you use some random pastebin type site there's a 100% chance you file will eventually either be deleted, or be redirected to some ad-filled embedded version. Github is hands-down the best place to host text files.)
 
