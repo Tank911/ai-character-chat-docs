@@ -176,7 +176,7 @@ And to reference `personality`, you'd use `${c[3]}` in the code. ChatGPT-4 shoul
 
 ## Give a character the ability to execute Python code
 
-This example has its own doc: [Running Python Code](#running-python-code)
+This example has its own doc: [Running Python Code](Running%20Python%20Code.md)
 
 Also see the "starter character" called "Python Coder".
 
