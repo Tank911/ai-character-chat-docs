@@ -13,13 +13,13 @@ Some examples of what you can do with this:
  * Give your character a voice using [kokoro-js](https://perchance.org/text-to-audiobook) or your browser's [built-in](https://user.uploads.dev/file/a0da0da67fe07f8ad9981ef3665d12fb.txt) text-to-speech
  * Allow your character to run custom JS or [Python](#running-python-code) code
  * Give your character the ability to create pictures using Stable Diffusion
- * [Auto-delete/retry messages](#custom-code-examples) from your character that contain certain keywords
+ * [Auto-delete/retry messages](CCE.md) from your character that contain certain keywords
  * Change the background image of the chat, or the chat bubble style, or the avatar images, or the music, depending on what's happening in your story
 
 
 ## Examples
 
-After reading this doc to get a sense of the basics, visit this page for more complex, "real-world" examples: [Custom Code Examples](#custom-code-examples)
+After reading this doc to get a sense of the basics, visit this page for more complex, "real-world" examples: [Custom Code Examples](CCE.md)
 
 ## The `oc` Object
 
